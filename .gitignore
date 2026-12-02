@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+music/*
+!music/.gitkeep
+node_modules/
+data/
+
+lavalink/*.jar
+lavalink/plugins/
+lavalink/logs/

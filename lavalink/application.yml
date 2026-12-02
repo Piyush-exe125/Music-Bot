@@ -1,0 +1,15 @@
+server:
+  address: 127.0.0.1
+  port: 2333
+lavalink:
+  server:
+    password: ${LAVALINK_PASSWORD}
+    sources:
+      youtube: false
+      soundcloud: true
+      http: false
+      local: false
+plugins:
+  youtube:
+    enabled: true
+    allowSearch: true

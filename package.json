@@ -1,0 +1,22 @@
+{
+  "name": "discord-music-bot",
+  "version": "1.0.0",
+  "description": "Play audio in a Discord voice channel with a per-server queue and a Now Playing panel. People in the bot's voice channel can control playback. The bot leaves after three minutes with an empty queue.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node --env-file-if-exists=.env index.js",
+    "check": "node --check index.js && node --check src/commands.js && node --check src/music.js && node --check src/storage.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "discord.js": "14.28.1",
+    "lavalink-client": "2.11.2"
+  }
+}
